@@ -1,5 +1,4 @@
 # library_management
-# Library Fine & Book Return Management System
 
 ## Project Overview
 The **Library Fine & Book Return Management System** is a console-based application developed in the C programming language. It helps manage library book records, student details, book issuing, book returns, and fine payments.
