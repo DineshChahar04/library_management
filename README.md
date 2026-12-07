@@ -53,31 +53,6 @@ If the book is returned within the allowed 7 days, no fine is charged.
 | Dynamic Memory Allocation | Create records using `malloc()` |
 | Date and Time | Calculate issue date, due date, and return date |
 
-## How to Run the Project
-
-### Step 1: Open the Project
-Open the project folder in Visual Studio Code.
-
-### Step 2: Open Terminal
-Open the VS Code terminal.
-
-### Step 3: Compile the Program
-
-```bash
-gcc library_management.c -o library.exe
-```
-
-### Step 4: Run the Program
-
-```bash
-./library.exe
-```
-
-For Windows PowerShell, use:
-
-```powershell
-.\library.exe
-```
 
 ## Project Limitations
 - Records are stored temporarily in memory.
